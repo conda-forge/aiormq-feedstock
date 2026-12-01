@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: aiormq
-  version: "7.2.5"
+  version: "7.2.6"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 250dc99381c004e0b9c3a58a38b0fc04564339aa1e05740fcf3a9578fe810fc2
+  sha256: f3131d6e42bc3c2fb871242cab42a38f15d387ec04993ffbbf594baf5515bb8b
 
 build:
   number: 0
